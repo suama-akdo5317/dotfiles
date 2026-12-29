@@ -62,6 +62,7 @@ brew "bearer/tap/bearer" # APIセキュリティスキャン
 # AWS
 # ============================================================
 brew "aws-sso-cli"                  # AWS SSO 認証管理
+brew "aws-vault"                    # AWS認証情報のセキュアな管理
 brew "awscli"                       # AWS CLI
 brew "cloudflared"                  # Cloudflare Tunnel
 
@@ -70,6 +71,7 @@ brew "cloudflared"                  # Cloudflare Tunnel
 # ============================================================
 brew "http-server"                  # 簡易HTTPサーバー (静的ファイル確認用)
 brew "lazydocker"                   # Docker管理TUI
+brew "mysql-client@8.4", link: true # MySQLクライアント
 brew "openjdk@17"                   # Java 17 開発キット
 brew "ariga/tap/atlas", link: false # DBスキーママイグレーション
 
