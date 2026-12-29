@@ -69,10 +69,8 @@ brew "cloudflared"                  # Cloudflare Tunnel
 # ============================================================
 # Development
 # ============================================================
-brew "http-server"                  # 簡易HTTPサーバー (静的ファイル確認用)
 brew "lazydocker"                   # Docker管理TUI
 brew "mysql-client@8.4", link: true # MySQLクライアント
-brew "openjdk@17"                   # Java 17 開発キット
 brew "ariga/tap/atlas", link: false # DBスキーママイグレーション
 
 # ============================================================
@@ -80,7 +78,6 @@ brew "ariga/tap/atlas", link: false # DBスキーママイグレーション
 # ============================================================
 cask "1password-cli"            # 1Password CLI
 cask "android-commandlinetools" # Android SDK コマンドラインツール
-cask "codexbar"                 # Codex/Claudeの使用量を表示するメニューバーアプリ
 cask "copilot-cli"              # AWS Copilot CLI
 cask "keyclu"                   # キーボードショートカット一覧表示
 cask "session-manager-plugin"   # AWS Session Manager Plugin
