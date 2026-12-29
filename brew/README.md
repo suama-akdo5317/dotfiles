@@ -31,18 +31,6 @@ git commit -m "brew: add <package>"
 brew bundle install --file=~/.dotfiles/brew/Brewfile
 ```
 
-### Java 17 と http-server のセットアップ
-
-シェルで mise を有効にしてから実行する。Node.js をまだ設定していない場合は、先に `mise use --global node@24` を実行する。
-
-```bash
-mise use --global java@17 npm:http-server@14.1.1
-mise exec -- java -version
-mise exec -- http-server --version
-```
-
-既存環境では `mise which java` と `mise which http-server` で実行先を確認してから、不要になった Homebrew 版を削除する。
-
 ### 注意点
 
 - `brew bundle dump` は依存ライブラリも出力するため、dump後は差分を確認して不要なものを取り除く
