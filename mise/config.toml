@@ -1,0 +1,4 @@
+[tools]
+node = "24"
+java = "17"
+"npm:http-server" = "14.1.1"
